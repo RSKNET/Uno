@@ -100,7 +100,6 @@ export default function TermsPage() {
             </p>
             <div className="p-3 bg-zinc-900 border border-zinc-800 rounded font-mono text-xs">
               <p className="text-zinc-400">Application: <span className="text-white">Uno Matrix</span></p>
-              <p className="text-zinc-400">Support Email: <a href="mailto:riskicahyadi.2nd@gmail.com" className="text-red-400 hover:text-red-300 underline">riskicahyadi.2nd@gmail.com</a></p>
             </div>
           </section>
 
